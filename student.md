@@ -21,6 +21,13 @@ _**To Be Continued**_
 
 ## Past talks 
 
+### Dec 3, 2026, 14:00-16:00 (UTC+8): Jicheng Ma
+
+**A proof of Hoffmann-Ostenhof's 3-decomposition conjecture**
+
+Abstract: 
+In 2011, Hoffmann-Ostenhof proposed the 3-Decomposition Conjecture (3DC), which asserts that every finite connected cubic loopless multigraph can be edge-decomposed into a spanning tree, a 2-regular subgraph, and a matching. Over the past fifteen years, this conjecture has attracted sustained attention: it has been confirmed for several important graph classes---such as planar cubic graphs, traceable cubic graphs, claw-free cubic graphs, and 3-connected cubic graphs of bounded path-width---and studied through relaxations that replace the matching by paths of length at most two, with Fan, Guo, and Zhou recently bounding the number of length-two paths by $(n - 4)/8$. In this talk, we present a complete proof of the 3-Decomposition Conjecture. Our proof rests on a new structural theorem on matching complements in connected bridgeless simple $\{2,3\}$-graphs: for any such graph $H$ with $k > 2$ vertices of degree two, H admits a matching M of size equal to its cyclomatic number $|E(H)| - |V(H)| + 1$ whose deletion leaves a single tree containing all degree-two vertices together with cycles disjoint from them. We will introduce the background of the problem, explain the main ideas of the inductive proof, and discuss some related open questions.
+
 ### Apr 21, 2025, 10:00-11:00 (UTC+8): Zhihan Jin, Xinqi Huang, ETH Zurich
 
 _**Colouring random Hasse diagrams and box-Delaunay graphs**_
